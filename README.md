@@ -152,6 +152,8 @@ Main whitepapers:
 
 &nbsp; [![](http://www.google.com/s2/favicons?domain=https://coinmarketcap.com/)&nbsp; **CoinMarketCap**](https://coinmarketcap.com/) &#x25BE; Cryptocurrency market cap rankings, charts, and more!
 
+&nbsp; [![](http://www.google.com/s2/favicons?domain=https://chartscout.io/)&nbsp; **ChartScout**](https://chartscout.io/) &#x25BE; Real time crypto chart pattern detection and automated trading alerts across multiple exchanges.
+
 &nbsp; [![](http://www.google.com/s2/favicons?domain=https://www.tradingview.com/)&nbsp; **TradingView**](https://tradingview.go2cloud.org/SH2Co) [&#x25BE;](https://www.tradingview.com/) Research and blogging platform for financial markets. Free charts & data.  
 <br>
 
