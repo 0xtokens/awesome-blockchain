@@ -3925,7 +3925,7 @@ Coming soon...
 
 ## Wallets
 
-Coming soon...
+- [Frostbyte Wallet API](https://frostbyte-landing.vercel.app) - Multi-chain non-custodial HD wallet API for AI agents. Generate wallets, check balances, send transactions, and execute cross-chain swaps across 9 blockchains (Ethereum, Base, Arbitrum, Optimism, Polygon, BSC, Avalanche, Solana, Bitcoin). REST API with OpenAPI spec and llms.txt.
 
 ## Portfolio
 
