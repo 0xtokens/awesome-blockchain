@@ -3921,7 +3921,8 @@ Coming soon...
 
 ### Market Research
 
-Coming soon...
+- [CoinPaprika](https://coinpaprika.com/) - Free crypto market data for 12,000+ coins and 350+ exchanges. [API](https://api.coinpaprika.com) with tickers, OHLCV, historical prices. No API key for free tier.
+- [DexPaprika](https://dexpaprika.com/) - Free DEX data across 34 blockchains. 30M+ pools, 27M+ tokens, real-time streaming. [API](https://api.dexpaprika.com) with no API key, no rate limits.
 
 ## Wallets
 
