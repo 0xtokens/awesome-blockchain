@@ -219,6 +219,7 @@ Communications with exchanges will be more secure if you use an encrypted email.
 
 [<div align="right">![Up](./img/up.png)</div>](#contents)
 
+- [Lianxinshe (链新社)](https://www.lianxinshe666.com/) - Chinese blockchain & Web3 news and educational resources for beginners.
 ## Cryptocurrencies
 
 - [Cryptoassets:](https://amzn.to/2u0GCc6) The Innovative Investor's Guide to Bitcoin and Beyond. - by Chris Burniske & Jack Tatar
