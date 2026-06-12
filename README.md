@@ -3921,7 +3921,7 @@ Coming soon...
 
 ### Market Research
 
-Coming soon...
+- [CoinMagnetic](https://coinmagnetic.com/en) - Exchange reviews, airdrop tracker with funding data, and 40+ free market tools (liquidation heatmap, ETF flows, withdrawal fees) in 9 languages.
 
 ## Wallets
 
