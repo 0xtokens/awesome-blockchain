@@ -534,6 +534,7 @@ Communications with exchanges will be more secure if you use an encrypted email.
 &nbsp; [![](http://www.google.com/s2/favicons?domain=https://game.com/)&nbsp; **Game.com**](https://game.com/) <sub><sup>([GTC](https://coinmarketcap.com/es/currencies/game/))</sup></sub> - Creating a global gaming and entertainment platform for blockchain digital currencies.  
 &nbsp; [![](http://www.google.com/s2/favicons?domain=https://funfair.io/)&nbsp; **Funfair**](https://funfair.io/) <sub><sup>([FUN](https://coinmarketcap.com/es/currencies/funfair/))</sup></sub> - Provides blockchain powered solutions to the online gaming industry.  
 &nbsp; [![](http://www.google.com/s2/favicons?domain=https://firstblood.io/)&nbsp; **FirstBlood**](https://firstblood.io/) <sub><sup>([1ST](https://coinmarketcap.com/es/currencies/firstblood/))</sup></sub> - Blockchain powered e-sports platform that allows players to challenge each other and win rewards.
+&nbsp; [![](http://www.google.com/s2/favicons?domain=https://blocklottos.com/)&nbsp; **Block Lottos**](https://blocklottos.com/games) - Blockchain lottery games on Polygon and Base with wallet-signed tickets, public draw data, and agent-readable API docs.
 
 [<div align="right">![Up](./img/up.png)</div>](#contents)
 
