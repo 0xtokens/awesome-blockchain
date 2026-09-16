@@ -153,6 +153,8 @@ Main whitepapers:
 &nbsp; [![](http://www.google.com/s2/favicons?domain=https://coinmarketcap.com/)&nbsp; **CoinMarketCap**](https://coinmarketcap.com/) &#x25BE; Cryptocurrency market cap rankings, charts, and more!
 
 &nbsp; [![](http://www.google.com/s2/favicons?domain=https://www.tradingview.com/)&nbsp; **TradingView**](https://tradingview.go2cloud.org/SH2Co) [&#x25BE;](https://www.tradingview.com/) Research and blogging platform for financial markets. Free charts & data.  
+
+&nbsp; [![](http://www.google.com/s2/favicons?domain=https://deepbluealpha.io/)&nbsp; **Deep Blue Alpha**](https://deepbluealpha.io/) &#x25BE; Free real-time Ethereum whale wallet tracker monitoring 20,000+ wallets with buy/sell classification, net flow analysis, and a live leaderboard.  
 <br>
 
 ### Start shopping with cryptocurrencies
