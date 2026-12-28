@@ -189,7 +189,7 @@ If you want to HOLD your cryptocurrencies for a long time, you can choose a **co
 
 &nbsp; [![](http://www.google.com/s2/favicons?domain=https://billfodl.com/)&nbsp; **Billfodl**](http://billfodl.com?afmc=28&utm_campaign=28&utm_source=leaddyno&utm_medium=affiliate) [&#x25BE;](https://billfodl.com/) The Safest Way to #HODL! We create offline products to keep your private keys safe.
 
-&nbsp; [![](http://www.google.com/s2/favicons?domain=https://cryptokeystack.com/)&nbsp; **CRYPTO**keystack](http://cryptokeystack.com/?rfsn=1546866.7eb41) &#x25BE; Stainless steel, DIY cryptocurrency wallet backup device for storing mnemonic phrases and private wallet keys.
+&nbsp; [![](http://www.google.com/s2/favicons?domain=https://www.tokenscout.tech/)&nbsp; **TokenScout Seed Phrase Backup Guide**](https://www.tokenscout.tech/2026/12/what-is-a-seed-phrase-backup-safely.html) &#x25BE; Beginner-friendly guide to what a seed phrase is and how to back it up safely offline.
 
 &nbsp; [![](http://www.google.com/s2/favicons?domain=https://coldti.com/)&nbsp; Cold**Ti**](https://amzn.to/2MSSfc0) [&#x25BE;](https://coldti.com/) The Simple way of cryptographic seed storage.  
 <br>
@@ -198,7 +198,7 @@ If you want to HOLD your cryptocurrencies for a long time, you can choose a **co
 
 Communications with exchanges will be more secure if you use an encrypted email.
 
-&nbsp; [![](http://www.google.com/s2/favicons?domain=https://protonmail.com/)&nbsp; **Protonmail**](hhttps://protonmail.com/) &#x25BE; Secure email that respects your privacy, brought to you by CERN scientists.  
+&nbsp; [![](http://www.google.com/s2/favicons?domain=https://protonmail.com/)&nbsp; **Protonmail**](https://protonmail.com/) &#x25BE; Secure email that respects your privacy, brought to you by CERN scientists.  
 <br>
 
 ### Keep learning
